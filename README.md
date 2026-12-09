@@ -20,7 +20,7 @@ Decades in TV broadcast, video production and 3D animation, which I still do thr
 Real tools, running in production, mostly private because they touch client and business data — named here because they're the evidence this is a genuine, working system, not a portfolio piece:
 
 - **Project Hub** — a local dashboard giving one view of every project on the drive, with an on-demand AI pass connecting work across them.
-- **Site Studio** — the workbench where all six sites are built, edited and released: a shared theme and block layer, a page editor, and gated releases that check every build first and roll a bad one back. Its public edition, **[Postwright](https://tools.belchamber.us/postwright/)**, is on the way ([case study](https://belchamber.us/work/postwright/)).
+- **[Postwright](https://tools.belchamber.us/postwright/)** (formerly Site Studio) — the workbench where all six sites are built, edited and released: a shared theme and block layer, a page editor, and gated releases that check every build first and roll a bad one back. A public edition is on the way ([case study](https://belchamber.us/work/postwright/)).
 - **Site Ops** — site health monitoring and infrastructure automation (SSH orchestration, encrypted credentials, rollback-safe updates) behind all six live sites.
 - **CS Powerhouse** — content and marketing operations: from idea to published article across every site.
 - **Media Hub** — the one media service: every image and video the sites publish, plus analysis of the video archive.
@@ -31,6 +31,7 @@ Real tools, running in production, mostly private because they touch client and 
 
 #### 🚀 Public repos
 
+- **[High Score Live](https://nextdayvideos.com/high-score-live/)** — a camera reads a gym scoreboard and puts a live score graphic on the game stream, built for volunteer crews. Installers: **[high-score-live-releases](https://github.com/aaronbelchamber/high-score-live-releases)**.
 - **[sturdykit](https://github.com/CS-Powerhouse/sturdykit)** — small, dependency-free building blocks for local apps, in Python and JavaScript: windowless subprocesses, atomic file writes, env files, loopback checks, libpq connection strings.
 - **[wp-auth-service](https://github.com/aaronbelchamber/wp-auth-service)** *(archived)* — standalone auth bridge that lets any app authenticate users through WordPress Application Passwords.
 - **[school-pickup-system](https://github.com/aaronbelchamber/school-pickup-system)** — a computer-vision concept for automating school carpool pickup lines, so staff stop hand-entering pickup numbers in the rain.
