@@ -13,15 +13,16 @@ Decades in TV broadcast, video production and 3D animation, which I still do thr
 - **Cloud Software Architect and Engineer, AI focus,** at a national company — enterprise cloud architecture, ETL pipelines, and cross-functional delivery at scale.
 - **Independent consulting** through Brandager (growth strategy, AI adoption, systems decisions), Belchamber.us (hands-on AI guidance, delivered personally) and Restoration Advertising (growth and tech for restoration and home-service companies, with video produced by Next Day Videos and a free directory that helps homeowners find them).
 - **Video production** through Next Day Videos.
+- **Belchamber LLC**, my Florida company, which owns and runs Brandager, Belchamber.us, Tools.Belchamber.us, Next Day Videos, Restoration Advertising and CS Powerhouse.
 - **Owner-operator** of six production sites and the tooling that keeps them healthy, secure, and shipping — see below.
 
 #### 🛠️ Internal systems I've built and run
 
 Real tools, running in production, mostly private because they touch client and business data — named here because they're the evidence this is a genuine, working system, not a portfolio piece:
 
-- **Project Hub** — a local dashboard giving one view of every project on the drive, with an on-demand AI pass connecting work across them.
+- **Project Hub** — a local dashboard giving one view of every project on the drive, with an on-demand AI pass connecting work across them. A free public edition, **[CS Powerhouse Hub](https://github.com/CS-Powerhouse/cs-powerhouse-hub)**, is in early preview.
 - **[Postwright](https://tools.belchamber.us/postwright/)** (formerly Site Studio) — the workbench where all six sites are built, edited and released: a shared theme and block layer, a page editor, and gated releases that check every build first and roll a bad one back. A public edition is on the way ([case study](https://belchamber.us/work/postwright/)).
-- **Site Ops** — site health monitoring and infrastructure automation (SSH orchestration, encrypted credentials, rollback-safe updates) behind all six live sites.
+- **Site Ops** — site health monitoring and infrastructure automation (SSH orchestration, encrypted credentials, rollback-safe updates) behind all six live sites. A free public edition, **[CS Powerhouse Site Ops](https://github.com/CS-Powerhouse/site-ops)**, is in early preview.
 - **CS Powerhouse** — content and marketing operations: from idea to published article across every site.
 - **Media Hub** — the one media service: every image and video the sites publish, plus analysis of the video archive.
 - **Crash Labs** — stands up local copies of any of these systems from any branch, close enough to production to test end to end.
@@ -31,6 +32,8 @@ Real tools, running in production, mostly private because they touch client and 
 
 #### 🚀 Public repos
 
+- **[CS Powerhouse Site Ops](https://github.com/CS-Powerhouse/site-ops)** *(v0.1.0, early preview)* — a free, self-hosted health dashboard for a handful of static sites on shared hosting.
+- **[CS Powerhouse Hub](https://github.com/CS-Powerhouse/cs-powerhouse-hub)** *(v0.1.0, early preview)* — a free app to start and stop dev services and see every git repository's state in one page.
 - **[High Score Live](https://nextdayvideos.com/high-score-live/)** — a camera reads a gym scoreboard and puts a live score graphic on the game stream, built for volunteer crews. Installers: **[high-score-live-releases](https://github.com/aaronbelchamber/high-score-live-releases)**.
 - **[sturdykit](https://github.com/CS-Powerhouse/sturdykit)** — small, dependency-free building blocks for local apps, in Python and JavaScript: windowless subprocesses, atomic file writes, env files, loopback checks, libpq connection strings.
 - **[wp-auth-service](https://github.com/aaronbelchamber/wp-auth-service)** *(archived)* — standalone auth bridge that lets any app authenticate users through WordPress Application Passwords.
