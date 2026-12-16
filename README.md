@@ -32,17 +32,14 @@ Real tools, running in production, mostly private because they touch client and 
 
 #### 🚀 Public repos
 
-- **[CS Powerhouse Site Ops](https://github.com/CS-Powerhouse/site-ops)** *(v0.1.0, early preview)* — a free, self-hosted health dashboard for a handful of static sites on shared hosting.
-- **[CS Powerhouse Hub](https://github.com/CS-Powerhouse/cs-powerhouse-hub)** *(v0.1.0, early preview)* — a free app to start and stop dev services and see every git repository's state in one page.
+- **[CS Powerhouse Site Ops](https://github.com/CS-Powerhouse/site-ops)** *(v0.1.1, early preview)* — a free, self-hosted health dashboard for a handful of static sites on shared hosting.
+- **[CS Powerhouse Hub](https://github.com/CS-Powerhouse/cs-powerhouse-hub)** *(v0.1.2, early preview)* — a free app to start and stop dev services and see every git repository's state in one page.
 - **[High Score Live](https://nextdayvideos.com/high-score-live/)** — a camera reads a gym scoreboard and puts a live score graphic on the game stream, built for volunteer crews. Installers: **[high-score-live-releases](https://github.com/aaronbelchamber/high-score-live-releases)**.
 - **[sturdykit](https://github.com/CS-Powerhouse/sturdykit)** — small, dependency-free building blocks for local apps, in Python and JavaScript: windowless subprocesses, atomic file writes, env files, loopback checks, libpq connection strings.
 - **[wp-auth-service](https://github.com/aaronbelchamber/wp-auth-service)** *(archived)* — standalone auth bridge that lets any app authenticate users through WordPress Application Passwords.
-- **[school-pickup-system](https://github.com/aaronbelchamber/school-pickup-system)** — a computer-vision concept for automating school carpool pickup lines, so staff stop hand-entering pickup numbers in the rain.
 - **[image-webp-converter](https://github.com/aaronbelchamber/image-webp-converter)** — WordPress plugin that auto-converts uploads to WEBP.
 
 #### 🧰 Stack
 
 Python · PHP · TypeScript/JavaScript · Astro · React · Dart/Flutter · Java/Spring Boot · .NET/C# · Docker · Kubernetes · Terraform · GCP · AWS · Azure DevOps · CI/CD · MySQL/PostgreSQL/BigQuery · REST/SOAP APIs · OpenCV · Claude, Gemini & Codex-driven engineering workflows
 
----
-6,400+ contributions in the last year, across public and private repos.
