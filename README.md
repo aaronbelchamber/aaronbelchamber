@@ -32,7 +32,7 @@ Real tools, running in production, mostly private because they touch client and 
 
 #### 🚀 Public repos
 
-- **[CS Powerhouse Site Ops](https://github.com/CS-Powerhouse/site-ops)** *(v0.1.1, early preview)* — a free, self-hosted health dashboard for a handful of static sites on shared hosting.
+- **[CS Powerhouse Site Ops](https://github.com/CS-Powerhouse/site-ops)** *(v0.1.2, early preview)* — a free, self-hosted health dashboard for a handful of static sites on shared hosting.
 - **[CS Powerhouse Hub](https://github.com/CS-Powerhouse/cs-powerhouse-hub)** *(v0.1.2, early preview)* — a free app to start and stop dev services and see every git repository's state in one page.
 - **[High Score Live](https://nextdayvideos.com/high-score-live/)** — a camera reads a gym scoreboard and puts a live score graphic on the game stream, built for volunteer crews. Installers: **[high-score-live-releases](https://github.com/aaronbelchamber/high-score-live-releases)**.
 - **[sturdykit](https://github.com/CS-Powerhouse/sturdykit)** — small, dependency-free building blocks for local apps, in Python and JavaScript: windowless subprocesses, atomic file writes, env files, loopback checks, libpq connection strings.
