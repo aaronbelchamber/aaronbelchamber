@@ -26,7 +26,7 @@ Real tools, running in production, mostly private because they touch client and 
 - **CS Powerhouse** — content and marketing operations: from idea to published article across every site.
 - **Media Hub** — the one media service: every image and video the sites publish, plus analysis of the video archive.
 - **Crash Labs** — stands up local copies of any of these systems from any branch, close enough to production to test end to end.
-- **auth-service-v1** — the JWT authentication backend behind my apps (successor to the WordPress-based bridge below).
+- **auth-service-v1** — the JWT authentication backend behind my apps (successor to an earlier WordPress-based bridge).
 - **claude-skills** — a versioned library of custom AI agent skills I use to run this whole estate.
 - **e2e-kit** — a shared browser/E2E testing framework used across every project.
 
@@ -36,7 +36,6 @@ Real tools, running in production, mostly private because they touch client and 
 - **[CS Powerhouse Hub](https://github.com/CS-Powerhouse/cs-powerhouse-hub)** *(v0.1.2, early preview)* — a free app to start and stop dev services and see every git repository's state in one page.
 - **[High Score Live](https://nextdayvideos.com/high-score-live/)** — a camera reads a gym scoreboard and puts a live score graphic on the game stream, built for volunteer crews. Installers: **[high-score-live-releases](https://github.com/aaronbelchamber/high-score-live-releases)**.
 - **[sturdykit](https://github.com/CS-Powerhouse/sturdykit)** — small, dependency-free building blocks for local apps, in Python and JavaScript: windowless subprocesses, atomic file writes, env files, loopback checks, libpq connection strings.
-- **[wp-auth-service](https://github.com/aaronbelchamber/wp-auth-service)** *(archived)* — standalone auth bridge that lets any app authenticate users through WordPress Application Passwords.
 - **[image-webp-converter](https://github.com/aaronbelchamber/image-webp-converter)** — WordPress plugin that auto-converts uploads to WEBP.
 
 #### 🧰 Stack
