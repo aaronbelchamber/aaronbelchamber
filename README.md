@@ -21,7 +21,7 @@ Decades in TV broadcast, video production and 3D animation, which I still do thr
 Real tools, running in production, mostly private because they touch client and business data — named here because they're the evidence this is a genuine, working system, not a portfolio piece:
 
 - **Project Hub** — a local dashboard giving one view of every project on the drive, with an on-demand AI pass connecting work across them. A free public edition, **[CS Powerhouse Hub](https://github.com/CS-Powerhouse/cs-powerhouse-hub)**, is in early preview.
-- **[Expresswright](https://tools.belchamber.us/expresswright/)** — the workbench where all seven sites are built, edited and released: a shared theme and block layer, a page editor, and gated releases that check every build first and roll a bad one back. A public edition is on the way ([case study](https://belchamber.us/work/expresswright/)).
+- **[Pubwright](https://tools.belchamber.us/expresswright/)** — the workbench where all seven sites are built, edited and released: a shared theme and block layer, a page editor, and gated releases that check every build first and roll a bad one back. A public edition is on the way ([case study](https://belchamber.us/work/expresswright/)).
 - **Site Ops** — site health monitoring and infrastructure automation (SSH orchestration, encrypted credentials, rollback-safe updates) behind all seven live sites. A free public edition, **[CS Powerhouse Site Ops](https://github.com/CS-Powerhouse/site-ops)**, is in early preview.
 - **CS Powerhouse** — content and marketing operations: from idea to published article across every site.
 - **Media Hub** — the one media service: every image and video the sites publish, plus analysis of the video archive.
